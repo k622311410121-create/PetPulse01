@@ -1,0 +1,912 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "myPets": "My Pets",
+    "aiChecker": "AI Symptom Checker",
+    "community": "Community",
+    "premium": "Upgrade to Premium",
+    "profile": "Profile",
+    "stats": "Statistics",
+    "manageUsers": "Manage Users",
+    "managePets": "Manage Pets",
+    "subscriptions": "Subscriptions",
+    "moderation": "Moderation",
+    "adminProfile": "Admin Profile",
+    "logout": "Log out"
+  },
+  "pets": {
+    "pageTitle": "My Pets",
+    "subtitleLimit": "Managing {{count}}/{{limit}} Pet Passport profiles",
+    "subtitleUnlimited": "Managing {{count}} Pet Passport profiles",
+    "addBtn": "Add Pet",
+    "viewProfile": "View Profile",
+    "male": "Male",
+    "female": "Female",
+    "ageYears_one": "{{count}} year",
+    "ageYears_other": "{{count}} years",
+    "ageMonths_one": "{{count}} month",
+    "ageMonths_other": "{{count}} months",
+    "empty": {
+      "title": "No pets yet",
+      "desc": "Add your first pet to start managing their health.",
+      "btnLimit": "Reached limit of {{limit}} pets",
+      "btnAdd": "Add Pet"
+    },
+    "modal": {
+      "addTitle": "Add New Pet",
+      "editTitle": "Edit Pet",
+      "nameLabel": "Pet Name",
+      "namePlaceholder": "e.g., Mochi",
+      "speciesLabel": "Species",
+      "genderLabel": "Gender",
+      "breedLabel": "Breed",
+      "breedPlaceholder": "e.g., Golden Retriever",
+      "ageLabel": "Age",
+      "agePlaceholder": "e.g., 3 years",
+      "weightLabel": "Weight",
+      "weightPlaceholder": "e.g., 28 kg",
+      "imageLabel": "Image",
+      "imageBtn": "Choose Image",
+      "cancelBtn": "Cancel",
+      "saveBtn": "Save Changes",
+      "addBtn": "Add Pet",
+      "deleteTitle": "Delete Pet",
+      "deleteConfirm": "Are you sure you want to delete <1>{{name}}</1>'s profile? This action cannot be undone.",
+      "deleteCancelBtn": "Cancel",
+      "deleteBtn": "Delete"
+    },
+    "toasts": {
+      "limitError": "Free plan is limited to {{limit}} pets",
+      "limitUpgradeError": "Free plan is limited to {{limit}} pets. Upgrade to add more!",
+      "updateSuccess": "Pet updated successfully",
+      "addSuccess": "New pet added",
+      "deleteSuccess": "Deleted \"{{name}}\""
+    },
+    "species": {
+      "dog": "Dog",
+      "cat": "Cat",
+      "bird": "Bird",
+      "mouse": "Mouse",
+      "rabbit": "Rabbit",
+      "turtle": "Turtle",
+      "other": "Other"
+    }
+  },
+  "auth": {
+    "layout": {
+      "backHome": "Back to home",
+      "welcome": "Welcome to PetPulse",
+      "desc": "Digital health passport & smart pet care for young pet lovers.",
+      "features": {
+        "timeline": "Health timeline & Health Score",
+        "ai": "AI Symptom Checker",
+        "community": "Pet community"
+      }
+    },
+    "login": {
+      "title": "Log In",
+      "subtitle": "Enter your email & password to continue.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "errorMsg": "Invalid email/password or account is locked.",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submitBtn": "Log In",
+      "quickAccess": "Quick Access",
+      "demoUser": "User",
+      "demoAdmin": "Admin",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Sign Up"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitlePart1": "Sign up for free — default to",
+      "subtitlePart2": "plan.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "John Doe",
+      "terms": "I agree to PetPulse's Terms of Service & Privacy Policy.",
+      "submitBtn": "Sign Up",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log In"
+    },
+    "forgot": {
+      "back": "Back",
+      "title": "Forgot Password?",
+      "subtitle": "Enter email to receive recovery OTP.",
+      "sendOtp": "Send OTP",
+      "otpSentTitle": "OTP Sent",
+      "otpSentDesc": "Check your inbox and enter the 6-digit code to reset your password.",
+      "confirmBtn": "Confirm & Log In"
+    }
+  },
+  "dashboard": {
+    "stats": {
+      "pets": "Pets",
+      "petsSub": "Managing",
+      "vaccines": "Vaccinations",
+      "vaccinesSub": "Completed",
+      "upcoming": "Upcoming",
+      "upcomingSub": "Pending",
+      "alerts": "Alerts",
+      "alertsSub": "Needs attention"
+    },
+    "welcome": {
+      "greeting": "Good morning",
+      "defaultName": "Nguyễn Văn An",
+      "message": "Your pets are healthy today. Don't forget {{petName}}'s medication schedule!",
+      "defaultPet": "your pet",
+      "askAi": "Ask AI about health",
+      "viewPets": "View pets"
+    },
+    "petsList": {
+      "title": "Your pets",
+      "viewAll": "View all"
+    },
+    "widgets": {
+      "trendTitle": "Trend",
+      "trendDesc": "Health score of {{petName}} in the last 4 months",
+      "scheduleTitle": "Upcoming schedule",
+      "noSchedule": "No upcoming schedule"
+    }
+  },
+  "layout": {
+    "notifications": "Notifications",
+    "sidebar": {
+      "expand": "Expand sidebar",
+      "collapse": "Collapse sidebar",
+      "adjustWidth": "Adjust sidebar width",
+      "plan": "Plan {{plan}}",
+      "premiumUnlocked": "Unlocked all features 🎉",
+      "freeUpgrade": "Upgrade to unlock unlimited AI",
+      "upgradeBtn": "Upgrade"
+    }
+  },
+  "ai": {
+    "page": {
+      "title": "AI Symptom Checker",
+      "subtitle": "Enter symptoms, AI analyzes your pet's condition."
+    },
+    "form": {
+      "title": "Describe symptoms",
+      "selectPet": "Select pet",
+      "symptomsLabel": "Symptoms",
+      "symptomsPlaceholder": "e.g., Pet stopped eating for 2 days, occasional dry cough and seems tired...",
+      "commonSymptoms": "Common symptoms:",
+      "btnAnalyzing": "Analyzing...",
+      "btnAnalyze": "Analyze with AI",
+      "warning": "⚠️ AI results are for reference only and do not replace a vet's diagnosis."
+    },
+    "result": {
+      "loading": "AI is analyzing symptoms...",
+      "empty": "AI analysis results will appear here after you enter symptoms.",
+      "title": "Analysis result",
+      "alert": "Alert: {{severity}}",
+      "conditions": "Possible conditions",
+      "firstAid": "First aid instructions",
+      "vetAdvice": "Vet recommendation",
+      "saveBtn": "Save to pet profile",
+      "toastSaved": "Saved consultation for {{name}}"
+    }
+  },
+  "home": {
+    "nav": {
+      "features": "Features",
+      "community-preview": "Community",
+      "cta": "Pricing",
+      "about": "About Us",
+      "faq": "FAQ"
+    },
+    "hero": {
+      "badge": "Smart Pet Care Platform",
+      "title1": "Digital",
+      "titleHighlight": "Health Passport",
+      "title2": "for your pet",
+      "desc": "PetPulse helps you manage records, track health timelines, schedule care, and consult with AI — all in one place.",
+      "loginBtn": "Log In",
+      "stats": {
+        "pets": "Pets",
+        "users": "Users",
+        "satisfaction": "Satisfaction"
+      },
+      "card": {
+        "title": "Digital Pet Passport",
+        "subtitle": "Your pet's health records, anywhere",
+        "score": "Health Score",
+        "calendar": "Care Schedule",
+        "ai": "AI Consult"
+      },
+      "floating": {
+        "vaccine": "Vaccine Tracking",
+        "vaccineSub": "Automatic reminders",
+        "notification": "Smart Notifications",
+        "notificationSub": "Never miss a visit"
+      }
+    },
+    "features": {
+      "sectionTitle": "Everything your pet needs, in one platform",
+      "sectionDesc": "From digital records to AI consults, PetPulse accompanies your pet's healthy journey.",
+      "flipHint": "Hover to learn more",
+      "timeline": {
+        "title": "Health Timeline",
+        "desc": "Track weight, nutrition & health status over time.",
+        "detail": "Track weight, nutrition, vaccination schedule, and health metrics in real-time. The auto-generated Health Score gives you a comprehensive view of your pet's well-being at a glance."
+      },
+      "ai": {
+        "title": "AI Symptom Checker",
+        "desc": "Enter symptoms, AI analyzes alert levels and provides first aid guidance.",
+        "detail": "Enter unusual symptoms and our AI analyzes severity levels with first-aid guidance. Make timely decisions and know when to visit the vet."
+      },
+      "calendar": {
+        "title": "Care Schedule",
+        "desc": "Reminders for check-ups, medication, and vaccines via in-app notifications.",
+        "detail": "Smart reminders for checkups, medication, vaccinations, and grooming. Get push notifications and emails so you never miss an important date."
+      },
+      "passport": {
+        "title": "Pet Passport",
+        "desc": "Comprehensive digital records: breed, microchip, vaccines, health score.",
+        "detail": "Comprehensive digital health records: breed info, microchip, vaccination history, lab results, and health score. Export PDF for vet visits."
+      },
+      "community": {
+        "title": "Pet Community",
+        "desc": "Share moments, learn care tips from a community of pet lovers.",
+        "detail": "Connect with pet lovers, share adorable moments, and learn care tips from experienced owners. Build a healthy pet community together."
+      },
+      "score": {
+        "title": "Health Score",
+        "desc": "Standardized health score with personalized care recommendations.",
+        "detail": "Standardized health score based on comprehensive health metrics. Get personalized care recommendations tailored to your pet's life stage."
+      }
+    },
+    "community": {
+      "sectionTitle": "Pet Lovers Community",
+      "sectionDesc": "Thousands of owners share moments and care tips every day.",
+      "review1": "Vaccine reminders are so convenient, I never forget them anymore!",
+      "review2": "Health Score helps me track my pet's weight clearly.",
+      "review3": "AI detected disease signs early, allowing for timely vet visits. Amazing!"
+    },
+    "pricing": {
+      "badge": "Pricing",
+      "sectionTitle": "Choose the right plan for you",
+      "sectionDesc": "Start for free, upgrade to Premium anytime to unlock all features.",
+      "popular": "MOST POPULAR",
+      "perMonth": "month",
+      "perYear": "year",
+      "forever": "forever",
+      "startFree": "Start for free",
+      "tryPlan": "Try {{planName}}",
+      "plans": {
+        "Free": {
+          "tagline": "Start caring for your pet for free",
+          "price": "$0",
+          "features": {
+            "0": "3 pets",
+            "1": "Basic health timeline",
+            "2": "Care schedule",
+            "3": "Pet community"
+          },
+          "missing": {
+            "0": "AI Symptom Checker",
+            "1": "Unlimited pets",
+            "2": "Advanced statistics"
+          }
+        },
+        "Premium": {
+          "tagline": "Unlock the full power of PetPulse",
+          "price": "$4.99",
+          "features": {
+            "0": "Unlimited pets",
+            "1": "Unlimited AI Symptom Checker",
+            "2": "Advanced Health Score",
+            "3": "Detailed statistics & reports",
+            "4": "Priority 24/7 support"
+          },
+          "missing": {}
+        },
+        "Premium Năm": {
+          "tagline": "Save over 20% vs monthly",
+          "price": "$49.99",
+          "features": {
+            "0": "Everything in Premium",
+            "1": "2 months free",
+            "2": "Yearly report"
+          },
+          "missing": {}
+        }
+      }
+    },
+    "about": {
+      "badge": "About Us",
+      "title": "PetPulse's Mission",
+      "desc": "PetPulse was born with the belief that every pet deserves comprehensive and scientific health care. We digitize health records and integrate AI technology to make tracking and caring for pets easier than ever.",
+      "detail": "Our vision is a world where no pet is left behind. We are building an open ecosystem connecting pet owners, veterinarians, and pet service providers — ensuring every pet gets timely care, real-time health monitoring, and a loving community supporting their journey.",
+      "values": {
+        "0": { "title": "Technology & Care", "desc": "Combine AI and veterinary expertise to deliver accurate, real-time health insights for every pet." },
+        "1": { "title": "Transparency & Trust", "desc": "Your pet's data is encrypted and secured to international standards. No sharing without your consent." },
+        "2": { "title": "Community & Support", "desc": "A compassionate network of pet lovers, vets, and experts — always ready to help you and your pet." }
+      },
+      "stats": {
+        "founded": "Founded",
+        "pets": "Pets",
+        "partners": "Vet Partners"
+      },
+      "points": {
+        "0": "International data security standards",
+        "1": "Experienced veterinary advisors",
+        "2": "Commitment to accompany your pet's life"
+      }
+    },
+    "faq": {
+      "sectionTitle": "Frequently Asked Questions",
+      "sectionDesc": "Common questions about PetPulse",
+      "items": {
+        "free": {
+          "q": "Is PetPulse free?",
+          "a": "Yes! You can start with the forever free plan, managing up to 3 pets. When you need to unlock all features, you can upgrade to Premium anytime."
+        },
+        "multiplePets": {
+          "q": "Can I manage multiple pets?",
+          "a": "Yes. The Free plan allows up to 3 pets. If you have more, the Premium plan supports unlimited pets, along with advanced features like AI Symptom Checker."
+        },
+        "aiAccuracy": {
+          "q": "Is the AI Symptom Checker accurate?",
+          "a": "The AI uses large language models to analyze symptoms based on veterinary databases. Results are for reference only and do not replace a vet's diagnosis."
+        },
+        "security": {
+          "q": "Is my data secure?",
+          "a": "Absolutely. We apply top-tier security standards: end-to-end encryption, multi-factor authentication, and compliance with privacy regulations."
+        },
+        "cancel": {
+          "q": "Can I cancel Premium anytime?",
+          "a": "Yes. You can cancel Premium anytime without additional fees. Benefits will remain until the end of the current billing cycle."
+        },
+        "supportedPets": {
+          "q": "What pets does PetPulse support?",
+          "a": "We support Dogs, Cats, Birds, Fish, Hamsters, and many other common pets."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to take better care of your pet?",
+      "desc": "Create a free account today. Upgrade to Premium anytime.",
+      "btn": "Create Free Account"
+    },
+    "footer": {
+      "copyright": "© 2026 PetPulse. Caring for pets with all our heart 🐾"
+    }
+  },
+  "profile": {
+    "pageTitle": "Profile",
+    "adminTitle": "Admin Profile",
+    "header": {
+      "coverBtn": "Upload cover",
+      "avatarBtn": "Upload avatar",
+      "defaultName": "John Doe",
+      "adminName": "Administrator"
+    },
+    "badges": {
+      "admin": "Admin",
+      "premium": "Premium",
+      "premiumYear": "Premium Năm",
+      "free": "Free"
+    },
+    "stats": {
+      "users": "users",
+      "pets": "pets",
+      "plans": "subscriptions",
+      "years": "years with PetPulse",
+      "records": "health records"
+    },
+    "tabs": {
+      "info": "Information",
+      "security": "Security",
+      "pets": "Pets",
+      "posts": "Posts"
+    },
+    "info": {
+      "title": "Personal Information",
+      "editBtn": "Edit",
+      "nameLabel": "Full Name",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone Number",
+      "birthDateLabel": "Birth Date",
+      "cityLabel": "City",
+      "genderLabel": "Gender",
+      "genderOptions": {
+        "Nam": "Male",
+        "Nữ": "Female",
+        "Khác": "Other"
+      },
+      "saveBtn": "Save Changes",
+      "cancelBtn": "Cancel",
+      "currentPlan": "Current Plan",
+      "emptyValue": "—"
+    },
+    "security": {
+      "title": "Security",
+      "pwdTitle": "Password",
+      "pwdDesc": "Change your account password.",
+      "pwdChangeBtn": "Change",
+      "currentPwd": "Current Password",
+      "newPwd": "New Password",
+      "confirmPwd": "Confirm New Password",
+      "updateBtn": "Update Password",
+      "cancelBtn": "Cancel"
+    },
+    "petsTab": {
+      "records": "records",
+      "emptyText": "You don't have any pets yet.",
+      "addBtn": "Add Pet",
+      "manageAllBtn": "Manage all pets"
+    },
+    "displayOptions": {
+      "title": "Display Options",
+      "cursorEffect": {
+        "title": "Cursor Effect",
+        "desc": "Show dog footprints following the mouse cursor"
+      }
+    },
+    "yearlyReport": {
+      "title": "Yearly Report",
+      "desc": "Download a comprehensive yearly report about your pets and health data",
+      "exportBtn": "Export Yearly Report",
+      "printBtn": "Print / Save PDF",
+      "userInfo": "User Information",
+      "petsStat": "Pets",
+      "vaccinationsStat": "Vaccinations",
+      "upcomingStat": "Upcoming",
+      "alertsStat": "Alerts",
+      "petList": "Pets List",
+      "healthTimeline": "Health Timeline",
+      "noData": "No data available",
+      "joined": "Joined",
+      "age": "Age",
+      "date": "Date",
+      "weight": "Weight",
+      "condition": "Condition",
+      "score": "Score",
+      "health": "Health",
+      "generatedOn": "Generated on"
+    }
+  },
+  "subscription": {
+    "pageTitle": "Upgrade Plan",
+    "pageSubtitle": "Unlock the full power of PetPulse",
+    "status": {
+      "currentBadge": "CURRENT PLAN",
+      "currentBtn": "Your current plan",
+      "freeBtn": "Free",
+      "upgradeBtn": "Upgrade to {{plan}}"
+    },
+    "plans": {
+      "Free": {
+        "price": "$0",
+        "period": "forever",
+        "features": {
+          "0": "3 pets",
+          "1": "Basic health timeline",
+          "2": "Care schedule",
+          "3": "Pet community"
+        },
+        "missing": {
+          "0": "AI Symptom Checker",
+          "1": "Unlimited pets",
+          "2": "Advanced statistics"
+        }
+      },
+        "Premium": {
+          "price": "$4.99",
+          "period": "month",
+          "features": {
+            "0": "Unlimited pets",
+            "1": "Unlimited AI Symptom Checker",
+            "2": "Advanced Health Score",
+            "3": "Detailed statistics & reports",
+            "4": "Priority 24/7 support"
+          },
+          "missing": {}
+        },
+      "Premium Năm": {
+        "price": "$49.99",
+        "period": "year",
+        "features": {
+          "0": "Everything in Premium",
+          "1": "2 months free",
+          "2": "Yearly report"
+        },
+        "missing": {}
+      }
+    },
+    "checkout": {
+      "back": "Go back",
+      "title": "Checkout",
+      "planName": "Plan {{name}}",
+      "nameOnCard": "Name on card",
+      "namePlaceholder": "JOHN DOE",
+      "cardNumber": "Card number",
+      "expiry": "Expiry",
+      "cvv": "CVV",
+      "securityText": "Payment information is encrypted & secure.",
+      "payBtn": "Pay {{price}}",
+      "successTitle": "Payment successful!",
+      "successDescPart1": "Your account has been upgraded to ",
+      "successDescPart2": ". All features are now unlocked.",
+      "backToDashboard": "Back to Dashboard",
+      "invoice": {
+        "title": "Invoice",
+        "downloadBtn": "Download Invoice",
+        "invoiceNum": "Invoice No.",
+        "date": "Date",
+        "customer": "Customer",
+        "plan": "Plan",
+        "amount": "Amount",
+        "period": "Billing Period",
+        "paymentMethod": "Payment Method",
+        "status": "Status",
+        "paid": "Paid",
+        "card": "Credit Card",
+        "footer": "PetPulse — Thank you for your trust!",
+        "printBtn": "Print Invoice"
+      }
+    }
+  },
+  "community": {
+    "pageTitle": "Pet Community",
+    "pageSubtitle": "Share moments & learn care tips from the community.",
+    "composer": {
+      "placeholder": "Share about your pet...",
+      "selectPet": "Select your pet...",
+      "photoBtn": "Photo",
+      "postBtn": "Post",
+      "addText": "Add text",
+      "overlayHint": "Add text on image",
+      "overlayDefault": "Text"
+    },
+    "story": {
+      "yourStory": "Your Story",
+      "post": "Post Story"
+    },
+    "post": {
+      "pending": "Pending",
+      "rejected": "Rejected",
+      "share": "Share",
+      "shared": "Shared",
+      "commentPlaceholder": "Write a comment..."
+    }
+  },
+  "notifications": {
+    "N-01": {
+      "title": "Reminder: Deworming for Mochi",
+      "subtitle": "Today 08:00"
+    },
+    "N-04": {
+      "title": "Routine checkup for Bắp is due soon",
+      "subtitle": "Tomorrow 14:30"
+    },
+    "AN-01": {
+      "title": "New post needs moderation",
+      "subtitle": "5 minutes ago"
+    },
+    "AN-02": {
+      "title": "New user registered: Trần Thị B",
+      "subtitle": "1 hour ago"
+    },
+    "AN-03": {
+      "title": "Premium revenue increased 15% vs last month",
+      "subtitle": "Yesterday"
+    },
+    "AN-04": {
+      "title": "Support request from Nguyễn Văn A",
+      "subtitle": "Yesterday 15:30"
+    },
+    "AN-05": {
+      "title": "Report: 3 violating accounts suspended",
+      "subtitle": "2 days ago"
+    },
+    "AN-06": {
+      "title": "System backup completed successfully",
+      "subtitle": "3 days ago"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "System Statistics",
+      "subtitle": "PetPulse metrics overview",
+      "exportReport": "Export Report",
+      "stats": {
+        "totalUsers": "Total Users",
+        "usersDesc": "User accounts",
+        "premiumUsers": "Premium Users",
+        "conversionRate": "{{rate}}% conversion",
+        "totalPets": "Total Pets",
+        "petsDesc": "Pets in system",
+        "aiUsage": "AI Usage",
+        "aiUsageDesc": "Consultations per {{range}}"
+      },
+      "revenue": {
+        "title": "Revenue",
+        "unit": "(million VND)",
+        "week": "Week",
+        "month": "Month",
+        "quarter": "Quarter",
+        "lastWeek": "(last week)",
+        "thisWeek": "(this week)"
+      },
+      "aiUsageChart": "AI Usage (requests/month)",
+      "report": {
+        "title": "PetPulse Report",
+        "subtitle": "System Statistics Report",
+        "printBtn": "Print / Save PDF",
+        "footer": "Report generated at {{time}} • Simulated data",
+        "users": "Users",
+        "totalUsers": "Total Users",
+        "free": "Free",
+        "premium": "Premium",
+        "conversionRate": "Conversion Rate",
+        "active": "Active",
+        "suspended": "Suspended",
+        "pets": "Pets",
+        "totalPets": "Total Pets",
+        "healthDistribution": "Health Distribution",
+        "topOwners": "Top Pet Owners",
+        "user": "User",
+        "plan": "Plan",
+        "petCount": "Pets",
+        "revenue": "Revenue",
+        "revenueUnit": "(million VND)",
+        "aiUsage": "AI Usage",
+        "aiUsageUnit": "Consultations",
+        "period": "Period",
+        "value": "Value"
+      },
+      "tiers": {
+        "excellent": "Excellent (90+)",
+        "good": "Good (75-89)",
+        "average": "Average (60-74)",
+        "poor": "Poor (<60)"
+      }
+    },
+    "users": {
+      "title": "User Management",
+      "subtitle": "{{count}} / {{total}} users",
+      "searchPlaceholder": "Search...",
+      "all": "All",
+      "empty": "No users found for this plan",
+      "table": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "plan": "Plan",
+        "petCount": "Pets",
+        "status": "Status"
+      }
+    },
+    "pets": {
+      "title": "Pet Management",
+      "subtitle": "{{count}} / {{total}} pets",
+      "allHealth": "All",
+      "allSpecies": "All Species",
+      "allOwners": "All Owners",
+      "empty": "No pets found",
+      "table": {
+        "id": "ID",
+        "name": "Name",
+        "species": "Species",
+        "breed": "Breed",
+        "owner": "Owner",
+        "health": "Health"
+      },
+      "healthValues": {
+        "good": "Good",
+        "normal": "Normal",
+        "attention": "Needs Attention"
+      }
+    },
+    "subs": {
+      "title": "Subscription Management",
+      "subtitle": "Service subscription plans",
+      "addBtn": "Add Plan",
+      "table": {
+        "plan": "Plan",
+        "price": "Price",
+        "features": "Features",
+        "subscribers": "Subscribers"
+      },
+      "modal": {
+        "title": "Add Subscription Plan",
+        "nameLabel": "Plan Name",
+        "namePlaceholder": "E.g. Premium Plus",
+        "priceLabel": "Price",
+        "pricePlaceholder": "E.g. 149,000VND",
+        "featuresLabel": "Features",
+        "featuresPlaceholder": "Feature description...",
+        "cancel": "Cancel",
+        "submit": "Add Plan",
+        "editTitle": "Edit Subscription Plan",
+        "save": "Save Changes",
+        "confirmDelete": {
+          "title": "Delete Plan",
+          "message": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        }
+      }
+    },
+    "moderation": {
+      "title": "Community Moderation",
+      "subtitle": "Moderate pet social network posts",
+      "status": {
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "pending": "Pending"
+      },
+      "deleteTooltip": "Delete Post",
+      "approveBtn": "Approve",
+      "rejectBtn": "Reject"
+    }
+  },
+  "petDetail": {
+    "notFound": "Pet not found",
+    "backToList": "Pet List",
+    "scoreLevel": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "attention": "Needs Attention"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "timeline": "Health Timeline",
+      "calendar": "Care Calendar",
+      "consult": "AI Consult History",
+      "settings": "Settings"
+    },
+    "overview": {
+      "healthScore": "Health Score",
+      "nutritionComposition": "Nutrition Composition",
+      "nutritionBalance": "Nutrition Balance",
+      "balance": "Balance",
+      "recommendation": "Recommendation: Maintain exercise routine, provide balanced nutrition, and schedule regular dental checkups.",
+      "latestStats": "Latest Health Stats",
+      "weight": "Weight",
+      "condition": "Condition",
+      "nutrition": "Nutrition",
+      "illness": "Illness",
+      "none": "None"
+    },
+    "timeline": {
+      "title": "Health Timeline",
+      "updateBtn": "Update Health",
+      "score": "Score"
+    },
+    "calendar": {
+      "title": "Health Care Calendar",
+      "addBtn": "Add Event",
+      "notificationMsg": "The system will send an in-app notification before each event.",
+      "scheduled": "Scheduled",
+      "completed": "Completed",
+      "month": "Month {{month}} Year {{year}}",
+      "weekdays": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      },
+      "restore": "Restore",
+      "completeBtn": "Complete"
+    },
+    "consult": {
+      "title": "AI Consult History",
+      "newBtn": "New Consult",
+      "emptyMsg": "No consult history yet. Use AI Symptom Checker to check health.",
+      "alert": "Alert",
+      "symptoms": "Symptoms",
+      "possibleDiseases": "Possible Diseases",
+      "firstAid": "First Aid"
+    },
+    "settings": {
+      "title": "{{name}}'s Profile Settings",
+      "items": {
+        "publicProfile": { "title": "Public Profile", "desc": "Allow community to view passport" },
+        "notifications": { "title": "Notification Reminders", "desc": "In-app notification before events" },
+        "autoScore": { "title": "Auto Calculate Health Score", "desc": "After each timeline update" },
+        "syncAI": { "title": "Save AI Consult Results", "desc": "Sync to pet profile" }
+      }
+    },
+    "modals": {
+      "health": {
+        "title": "Update Health Timeline",
+        "mealDetailsLabel": "Today's meal details (e.g., 100g chicken, 50g rice)",
+        "mealDetailsPlaceholder": "Enter details and quantities of the food...",
+        "weightLabel": "Weight (kg)",
+        "weightPlaceholder": "Ex: 28",
+        "conditionLabel": "Health Condition",
+        "nutritionLabel": "Nutrition Status",
+        "nutritionPlaceholder": "Ex: Balanced",
+        "illnessLabel": "Illness Status (if any)",
+        "illnessPlaceholder": "Leave blank if healthy",
+        "cancelBtn": "Cancel",
+        "saveBtn": "Save & Calculate Score"
+      },
+      "event": {
+        "title": "Add Care Event",
+        "nameLabel": "Event Name",
+        "namePlaceholder": "Ex: Regular Checkup",
+        "dateLabel": "Date",
+        "timeLabel": "Time",
+        "repeatLabel": "Repeat",
+        "typeLabel": "Event Type",
+        "customTypeLabel": "Enter custom event type",
+        "customTypePlaceholder": "Ex: Bathing, nail trimming...",
+        "cancelBtn": "Cancel",
+        "saveBtn": "Add to Calendar"
+      },
+      "cancelEvent": {
+        "title": "Cancel Recurring Event",
+        "desc": "How do you want to cancel ",
+        "cancelOccurrenceBtn": "Cancel event on {{date}}",
+        "cancelSeriesBtn": "Cancel all recurring events",
+        "keepBtn": "Keep"
+      }
+    },
+    "nutrition": {
+      "protein": "Protein",
+      "fat": "Fat",
+      "carbs": "Carbs",
+      "fiber": "Fiber",
+      "vitamins": "Vitamins",
+      "recommendation": {
+        "default": "Please enter detailed meal components (e.g., 100g chicken, rice) for accurate nutrition analysis.",
+        "good": "The meal is fairly well balanced.",
+        "missingProtein": "The meal lacks Protein, please add meat or fish.",
+        "missingFiber": "The meal lacks fiber, please add vegetables to support digestion.",
+        "highFat": "The fat content is slightly high, consider reducing it to prevent overweight.",
+        "excellent": "Excellent! The meal is highly nutritious and well-balanced."
+      }
+    },
+    "quickFoods": {
+      "pate": { "label": "Pate", "value": "1 can of Pate" },
+      "kibble": { "label": "Kibble", "value": "100g Kibble" },
+      "chicken": { "label": "Shredded Chicken", "value": "50g Shredded Chicken" },
+      "rice": { "label": "Rice", "value": "1 bowl of Rice" },
+      "veggies": { "label": "Veggies", "value": "A portion of Veggies" }
+    },
+    "dynamic": {
+      "condition": {
+        "tốt": "Good",
+        "bình thường": "Normal",
+        "cần chú ý": "Needs Attention"
+      },
+      "nutrition": {
+        "cân bằng": "Balanced",
+        "kém": "Poor"
+      },
+      "eventType": {
+        "khám": "Checkup",
+        "uống thuốc": "Medication",
+        "tiêm phòng": "Vaccination",
+        "khác": "Other"
+      },
+      "repeat": {
+        "không lặp": "No repeat",
+        "hằng ngày": "Daily",
+        "hằng tuần": "Weekly"
+      },
+      "severity": {
+        "cao": "High",
+        "trung bình": "Medium",
+        "thấp": "Low"
+      }
+    }
+  },
+  "common": {
+    "cancel": "Cancel",
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next"
+    }
+  }
+}
